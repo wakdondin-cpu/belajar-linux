@@ -1,0 +1,9 @@
+{
+  "name": "Belajar Linux + Tailscale",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "runArgs": ["--device=/dev/net/tun"],
+  "features": {
+    "ghcr.io/tailscale/codespace/tailscale": {}
+  },
+  "postStartCommand": "bash .devcontainer/hubungkan.sh"
+}
